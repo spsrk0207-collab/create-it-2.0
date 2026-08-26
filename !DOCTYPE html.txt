@@ -1,0 +1,3010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CREATE IT — Turn Ideas Into Businesses</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    font-family:Inter,Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+button,input,textarea,select{
+    font-family:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.hidden{
+    display:none!important;
+}
+
+:root{
+    --black:#050505;
+    --black2:#0c0c0c;
+    --white:#fff;
+    --gray:#8a8a8a;
+    --line:#272727;
+    --light:#f4f4f4;
+}
+
+.serif,
+h1,h2,h3,h4,
+.logo{
+    font-family:"Cormorant Garamond",Georgia,serif;
+}
+
+.eyebrow{
+    font-size:10px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:#707070;
+    margin-bottom:25px;
+}
+
+.section-title{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:clamp(60px,8vw,115px);
+    font-weight:500;
+    line-height:.78;
+    letter-spacing:-2px;
+}
+
+.muted{
+    color:var(--gray);
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:fixed;
+    z-index:1000;
+    top:0;
+    left:0;
+    width:100%;
+    height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 6%;
+    background:rgba(5,5,5,.92);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid #202020;
+}
+
+.logo{
+    font-size:31px;
+    font-weight:700;
+    letter-spacing:4px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    color:#999;
+    font-size:11px;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.nav-login{
+    border:1px solid #555;
+    background:transparent;
+    color:#fff;
+    border-radius:100px;
+    padding:10px 18px;
+    font-size:10px;
+    letter-spacing:1px;
+}
+
+.nav-login:hover{
+    background:#fff;
+    color:#000;
+}
+
+.mobile-menu{
+    display:none;
+    border:0;
+    background:none;
+    color:#fff;
+    font-size:26px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    padding:140px 7% 100px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    background:
+        radial-gradient(
+            circle at center,
+            #1a1a1a 0%,
+            #080808 35%,
+            #050505 70%
+        );
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    border:1px solid #1e1e1e;
+    border-radius:50%;
+    opacity:.35;
+    pointer-events:none;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:clamp(90px,17vw,230px);
+    line-height:.63;
+    font-weight:600;
+    letter-spacing:-8px;
+}
+
+.hero h1 span{
+    display:block;
+    font-style:italic;
+    font-weight:400;
+}
+
+.hero-description{
+    max-width:670px;
+    color:#999;
+    font-size:16px;
+    line-height:1.8;
+    margin:65px auto 32px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:100px;
+    padding:15px 27px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    border:1px solid #444;
+    transition:.25s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-white{
+    background:#fff;
+    color:#000;
+    border-color:#fff;
+}
+
+.btn-outline{
+    color:#fff;
+    background:transparent;
+}
+
+.btn-outline:hover{
+    background:#fff;
+    color:#000;
+}
+
+/* STATS */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+}
+
+.stat{
+    padding:35px;
+    text-align:center;
+    border-right:1px solid var(--line);
+}
+
+.stat:last-child{
+    border-right:0;
+}
+
+.stat-number{
+    font-family:"Cormorant Garamond",serif;
+    font-size:45px;
+}
+
+.stat-label{
+    color:#777;
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-top:5px;
+}
+
+/* SECTIONS */
+
+.section{
+    padding:130px 7%;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+}
+
+/* FOUR DOORS */
+
+.doors{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    margin-top:60px;
+    border-left:1px solid var(--line);
+    border-top:1px solid var(--line);
+}
+
+.door{
+    min-height:390px;
+    padding:35px;
+    border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    transition:.35s;
+}
+
+.door-number{
+    color:#666;
+    font-size:11px;
+}
+
+.door h3{
+    font-size:54px;
+    margin-top:130px;
+    margin-bottom:17px;
+}
+
+.door p{
+    color:#777;
+    line-height:1.7;
+    font-size:13px;
+}
+
+.door:hover{
+    background:#fff;
+    color:#000;
+}
+
+.door:hover p{
+    color:#555;
+}
+
+/* QUESTIONNAIRE */
+
+.questionnaire-section{
+    background:var(--light);
+    color:#000;
+}
+
+.questionnaire-intro{
+    max-width:650px;
+}
+
+.questionnaire-box{
+    max-width:950px;
+    margin:60px auto 0;
+    background:#fff;
+    border:1px solid #ddd;
+    padding:50px;
+}
+
+.progress-track{
+    height:3px;
+    background:#ddd;
+    margin-bottom:40px;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+    background:#000;
+    transition:width .4s;
+}
+
+.question-count{
+    color:#888;
+    font-size:10px;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.question-title{
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(42px,6vw,70px);
+    line-height:.9;
+    margin-bottom:35px;
+}
+
+.options{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.option{
+    width:100%;
+    padding:20px;
+    background:#fff;
+    border:1px solid #d0d0d0;
+    text-align:left;
+    font-size:13px;
+    transition:.2s;
+}
+
+.option:hover,
+.option.selected{
+    background:#000;
+    color:#fff;
+    border-color:#000;
+}
+
+.question-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:35px;
+}
+
+.dark-btn{
+    background:#000;
+    color:#fff;
+    border:0;
+    border-radius:100px;
+    padding:14px 24px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* RESULTS */
+
+.results-section{
+    border-top:1px solid var(--line);
+}
+
+.results-intro{
+    max-width:650px;
+    color:#888;
+    line-height:1.8;
+    margin:30px 0 50px;
+}
+
+.idea-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.idea-card{
+    background:#0b0b0b;
+    border:1px solid #242424;
+    padding:38px;
+    transition:.3s;
+}
+
+.idea-card:hover{
+    transform:translateY(-5px);
+    border-color:#555;
+}
+
+.ai-tag{
+    display:inline-block;
+    padding:6px 11px;
+    border:1px solid #444;
+    border-radius:100px;
+    color:#999;
+    font-size:8px;
+    letter-spacing:2px;
+}
+
+.idea-card h3{
+    font-size:48px;
+    line-height:.9;
+    margin:22px 0;
+}
+
+.idea-card>p{
+    color:#999;
+    line-height:1.7;
+    font-size:13px;
+}
+
+.idea-detail{
+    border-top:1px solid #222;
+    padding-top:20px;
+    margin-top:22px;
+}
+
+.idea-detail-title{
+    color:#fff;
+    font-size:9px;
+    letter-spacing:2px;
+    margin-bottom:8px;
+}
+
+.idea-detail p,
+.idea-detail li{
+    color:#888;
+    font-size:13px;
+    line-height:1.65;
+}
+
+.idea-detail ul{
+    padding-left:18px;
+}
+
+.idea-actions{
+    margin-top:28px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+/* BLUEPRINT */
+
+.blueprint{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:#222;
+    border:1px solid #222;
+    margin-top:60px;
+}
+
+.blueprint-card{
+    background:#080808;
+    padding:35px;
+    min-height:250px;
+}
+
+.blueprint-card span{
+    color:#666;
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+.blueprint-card h3{
+    font-size:32px;
+    margin:25px 0 12px;
+}
+
+.blueprint-card p{
+    color:#888;
+    line-height:1.7;
+    font-size:13px;
+}
+
+/* INFINITE IDEAS */
+
+.infinite-section{
+    text-align:center;
+    background:
+        radial-gradient(
+            circle at center,
+            #171717,
+            #050505 60%
+        );
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+}
+
+.infinity-symbol{
+    font-family:"Cormorant Garamond",serif;
+    font-size:180px;
+    line-height:.6;
+    margin-bottom:40px;
+}
+
+.infinite-title{
+    font-family:"Cormorant Garamond",serif;
+    font-size:clamp(65px,9vw,120px);
+    line-height:.8;
+}
+
+.infinite-text{
+    max-width:600px;
+    margin:25px auto 35px;
+    color:#888;
+    line-height:1.8;
+}
+
+.category-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px;
+    max-width:900px;
+    margin:0 auto 35px;
+}
+
+.category{
+    border:1px solid #333;
+    color:#888;
+    border-radius:100px;
+    padding:9px 14px;
+    font-size:10px;
+}
+
+/* PRICING */
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    max-width:950px;
+    gap:20px;
+    margin-top:60px;
+}
+
+.plan{
+    border:1px solid #292929;
+    padding:42px;
+}
+
+.plan.featured{
+    background:#fff;
+    color:#000;
+}
+
+.plan-label{
+    color:#777;
+    font-size:9px;
+    letter-spacing:3px;
+}
+
+.plan h3{
+    font-size:55px;
+    margin-top:15px;
+}
+
+.plan-price{
+    font-size:58px;
+    font-weight:700;
+    margin:20px 0;
+}
+
+.plan-price small{
+    font-size:12px;
+    color:#777;
+    font-weight:400;
+}
+
+.plan ul{
+    list-style:none;
+    margin:30px 0;
+}
+
+.plan li{
+    padding:12px 0;
+    border-bottom:1px solid #333;
+    color:#999;
+    font-size:12px;
+}
+
+.plan.featured li{
+    border-color:#ddd;
+}
+
+.plan-button{
+    width:100%;
+}
+
+/* NETWORK */
+
+.network-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:60px;
+}
+
+.network-card{
+    border:1px solid #252525;
+    padding:35px;
+}
+
+.avatar{
+    width:70px;
+    height:70px;
+    border:1px solid #fff;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-family:"Cormorant Garamond",serif;
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.network-card h3{
+    font-size:34px;
+}
+
+.network-card p{
+    color:#888;
+    line-height:1.7;
+    margin:12px 0 25px;
+    font-size:13px;
+}
+
+/* CONTACT */
+
+.contact-section{
+    background:#fff;
+    color:#000;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:100px;
+}
+
+.contact-copy{
+    max-width:550px;
+}
+
+.contact-copy p{
+    color:#666;
+    line-height:1.8;
+    margin-top:30px;
+}
+
+.contact-email{
+    display:inline-block;
+    margin-top:25px;
+    font-weight:700;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    border:1px solid #ccc;
+    padding:17px;
+    outline:none;
+    background:#fff;
+    color:#000;
+}
+
+.contact-form textarea{
+    min-height:180px;
+    resize:vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#000;
+}
+
+.form-message{
+    color:#17833f;
+    font-size:12px;
+}
+
+/* FAQ */
+
+.faq-list{
+    max-width:900px;
+    margin-top:60px;
+}
+
+.faq{
+    border-top:1px solid #292929;
+}
+
+.faq:last-child{
+    border-bottom:1px solid #292929;
+}
+
+.faq-question{
+    width:100%;
+    padding:25px 0;
+    background:none;
+    border:0;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    text-align:left;
+    font-family:"Cormorant Garamond",serif;
+    font-size:30px;
+}
+
+.faq-answer{
+    color:#888;
+    line-height:1.8;
+    padding:0 0 25px;
+    max-width:750px;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    z-index:5000;
+    inset:0;
+    display:none;
+    place-items:center;
+    padding:20px;
+    background:rgba(0,0,0,.85);
+}
+
+.modal.active{
+    display:grid;
+}
+
+.modal-box{
+    width:100%;
+    max-width:470px;
+    background:#fff;
+    color:#000;
+    padding:45px;
+    position:relative;
+}
+
+.modal-close{
+    position:absolute;
+    right:18px;
+    top:18px;
+    border:0;
+    background:none;
+    font-size:25px;
+}
+
+.modal-title{
+    font-family:"Cormorant Garamond",serif;
+    font-size:60px;
+    line-height:.8;
+    margin-bottom:30px;
+}
+
+.modal-input{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    margin-bottom:10px;
+}
+
+.modal-submit{
+    width:100%;
+    background:#000;
+    color:#fff;
+    border:0;
+    padding:15px;
+    margin-top:5px;
+}
+
+/* TOAST */
+
+.toast{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:7000;
+    background:#fff;
+    color:#000;
+    padding:16px 22px;
+    border-radius:6px;
+    font-size:12px;
+    transform:translateY(120px);
+    opacity:0;
+    transition:.3s;
+}
+
+.toast.show{
+    transform:translateY(0);
+    opacity:1;
+}
+
+/* FOOTER */
+
+footer{
+    padding:65px 7%;
+    border-top:1px solid #222;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    color:#666;
+    font-size:11px;
+}
+
+.footer-brand{
+    font-family:"Cormorant Garamond",serif;
+    font-size:30px;
+    color:#fff;
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:block;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stat:nth-child(2){
+        border-right:0;
+    }
+
+    .doors,
+    .idea-grid,
+    .blueprint,
+    .pricing-grid,
+    .network-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .options{
+        grid-template-columns:1fr;
+    }
+
+    .questionnaire-box{
+        padding:25px;
+    }
+
+    .hero h1{
+        font-size:95px;
+        letter-spacing:-4px;
+    }
+
+    .hero::after{
+        width:300px;
+        height:300px;
+    }
+
+    .section{
+        padding:90px 5%;
+    }
+
+    .section-title{
+        font-size:68px;
+    }
+
+    .door{
+        min-height:300px;
+    }
+
+    .door h3{
+        margin-top:90px;
+    }
+
+    footer{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+<a href="#home" class="logo">
+CREATE IT
+</a>
+
+<div class="nav-links">
+
+<a href="#method">METHOD</a>
+<a href="#discover">DISCOVER</a>
+<a href="#ideas">IDEAS</a>
+<a href="#network">NETWORK</a>
+<a href="#pricing">PRICING</a>
+<a href="#contact">CONTACT</a>
+
+<button class="nav-login" onclick="openLogin()">
+LOGIN
+</button>
+
+</div>
+
+<button class="mobile-menu" onclick="scrollToSection('discover')">
+☰
+</button>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+CREATE IT · 2026
+</div>
+
+<h1>
+CREATE
+<span>IT.</span>
+</h1>
+
+<p class="hero-description">
+
+Your next business could be hidden inside your skills,
+interests, experiences and the problems people face every day.
+
+<br><br>
+
+Answer a few questions.
+Let CREATE IT turn your answers into business opportunities.
+
+</p>
+
+<div class="buttons">
+
+<a href="#discover" class="btn btn-white">
+DISCOVER MY STARTUP →
+</a>
+
+<a href="#pricing" class="btn btn-outline">
+VIEW MEMBERSHIP
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+<div class="stat-number">∞</div>
+<div class="stat-label">Ideas</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">AI</div>
+<div class="stat-label">Intelligence</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">4</div>
+<div class="stat-label">Doors</div>
+</div>
+
+<div class="stat">
+<div class="stat-number">2026</div>
+<div class="stat-label">Founded</div>
+</div>
+
+</div>
+
+
+<!-- FOUR DOORS -->
+
+<section id="method" class="section">
+
+<div class="container">
+
+<div class="eyebrow">
+THE CREATE IT METHOD
+</div>
+
+<h2 class="section-title">
+Four doors.<br>
+Infinite ways.
+</h2>
+
+<p class="muted" style="max-width:650px;line-height:1.8;margin-top:30px">
+
+CREATE IT doesn't simply throw random business ideas at you.
+The system starts with you and connects your abilities with
+real problems, markets and opportunities.
+
+</p>
+
+<div class="doors">
+
+<div class="door">
+
+<div class="door-number">
+01
+</div>
+
+<h3>
+YOU
+</h3>
+
+<p>
+Your skills, interests, experience, resources,
+personality and ambitions.
+</p>
+
+</div>
+
+
+<div class="door">
+
+<div class="door-number">
+02
+</div>
+
+<h3>
+PROBLEM
+</h3>
+
+<p>
+Problems that people, students, companies and
+communities face every day.
+</p>
+
+</div>
+
+
+<div class="door">
+
+<div class="door-number">
+03
+</div>
+
+<h3>
+MARKET
+</h3>
+
+<p>
+Customers, industries, trends, competitors and
+emerging opportunities.
+</p>
+
+</div>
+
+
+<div class="door">
+
+<div class="door-number">
+04
+</div>
+
+<h3>
+CREATE
+</h3>
+
+<p>
+Combine everything into startup and business
+opportunities worth testing.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- QUESTIONNAIRE -->
+
+<section id="discover" class="section questionnaire-section">
+
+<div class="container">
+
+<div class="questionnaire-intro">
+
+<div class="eyebrow">
+CREATE AI
+</div>
+
+<h2 class="section-title">
+Find what<br>
+you should build.
+</h2>
+
+<p style="color:#666;line-height:1.8;margin-top:30px">
+
+Answer honestly.
+The better your answers, the more useful your ideas become.
+
+</p>
+
+</div>
+
+
+<div class="questionnaire-box">
+
+<div class="progress-track">
+
+<div id="progressBar" class="progress-bar"></div>
+
+</div>
+
+
+<div id="questionCount" class="question-count"></div>
+
+<h3 id="questionTitle" class="question-title"></h3>
+
+<div id="questionOptions" class="options"></div>
+
+
+<div class="question-buttons">
+
+<button id="backButton"
+class="dark-btn"
+onclick="previousQuestion()">
+
+← BACK
+
+</button>
+
+<button id="nextButton"
+class="dark-btn"
+onclick="nextQuestion()">
+
+NEXT →
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RESULTS -->
+
+<section id="results" class="section results-section hidden">
+
+<div class="container">
+
+<div class="eyebrow">
+YOUR CREATE IT RESULTS
+</div>
+
+<h2 class="section-title">
+Your opportunities.
+</h2>
+
+<p class="results-intro">
+
+CREATE IT has connected your answers to potential customer
+problems, business models and execution paths.
+
+These are opportunities to validate, not guarantees of profit.
+
+</p>
+
+
+<div id="ideaGrid" class="idea-grid"></div>
+
+
+<div id="loading" class="ai-loading hidden">
+
+<div class="loader"></div>
+
+<p>
+CREATE AI is generating more opportunities...
+</p>
+
+</div>
+
+
+<div style="text-align:center;margin-top:50px">
+
+<button class="btn btn-white"
+onclick="generateMoreIdeas()">
+
+∞ GENERATE MORE IDEAS
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EXECUTION BLUEPRINT -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="eyebrow">
+FROM IDEA TO ACTION
+</div>
+
+<h2 class="section-title">
+Don't stop<br>
+at the idea.
+</h2>
+
+
+<div class="blueprint">
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 01
+</span>
+
+<h3>
+Validate
+</h3>
+
+<p>
+Talk to potential customers before spending heavily.
+Find out whether the problem is real and valuable.
+</p>
+
+</div>
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 02
+</span>
+
+<h3>
+Build
+</h3>
+
+<p>
+Create the smallest useful version of your product
+or service and put it in front of real users.
+</p>
+
+</div>
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 03
+</span>
+
+<h3>
+Sell
+</h3>
+
+<p>
+Try to get your first paying customers before
+worrying about scaling.
+</p>
+
+</div>
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 04
+</span>
+
+<h3>
+Improve
+</h3>
+
+<p>
+Use customer feedback to improve the product
+and strengthen your value proposition.
+</p>
+
+</div>
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 05
+</span>
+
+<h3>
+Market
+</h3>
+
+<p>
+Develop repeatable customer acquisition through
+content, partnerships and sales.
+</p>
+
+</div>
+
+
+<div class="blueprint-card">
+
+<span>
+STEP 06
+</span>
+
+<h3>
+Scale
+</h3>
+
+<p>
+Once the model works, automate processes,
+build a team and expand carefully.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INFINITE IDEAS -->
+
+<section id="ideas" class="section infinite-section">
+
+<div class="container">
+
+<div class="infinity-symbol">
+∞
+</div>
+
+<h2 class="infinite-title">
+Infinite Ideas.
+</h2>
+
+<p class="infinite-text">
+
+One answer doesn't have to lead to one business.
+Explore different industries, models and customer groups
+to discover possibilities you may never have considered.
+
+</p>
+
+
+<div class="category-list">
+
+<span class="category">AI</span>
+<span class="category">TECHNOLOGY</span>
+<span class="category">EDUCATION</span>
+<span class="category">E-COMMERCE</span>
+<span class="category">FINANCE</span>
+<span class="category">FOOD</span>
+<span class="category">FASHION</span>
+<span class="category">GAMING</span>
+<span class="category">STUDENT BUSINESS</span>
+<span class="category">SAAS</span>
+<span class="category">B2B</span>
+<span class="category">LOCAL BUSINESS</span>
+
+</div>
+
+
+<button class="btn btn-white"
+onclick="goToDiscover()">
+
+CREATE ANOTHER IDEA
+
+</button>
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing" class="section">
+
+<div class="container">
+
+<div class="eyebrow">
+CREATE IT PRO
+</div>
+
+<h2 class="section-title">
+Create without<br>
+limits.
+</h2>
+
+<p class="muted"
+style="max-width:600px;line-height:1.8;margin-top:30px">
+
+Choose a plan and unlock the full CREATE IT experience.
+
+</p>
+
+
+<div class="pricing-grid">
+
+
+<div class="plan">
+
+<div class="plan-label">
+MONTHLY
+</div>
+
+<h3>
+Monthly
+</h3>
+
+<div class="plan-price">
+₹300
+<small>/month</small>
+</div>
+
+
+<ul>
+
+<li>
+✓ Unlimited idea generation
+</li>
+
+<li>
+✓ Business ideas
+</li>
+
+<li>
+✓ Startup roadmaps
+</li>
+
+<li>
+✓ Revenue strategies
+</li>
+
+<li>
+✓ Marketing suggestions
+</li>
+
+<li>
+✓ Founder network
+</li>
+
+</ul>
+
+
+<button class="dark-btn plan-button"
+onclick="selectPlan('Monthly','₹300/month')">
+
+START MONTHLY
+
+</button>
+
+</div>
+
+
+<div class="plan featured">
+
+<div class="plan-label">
+YEARLY
+</div>
+
+<h3>
+Yearly
+</h3>
+
+<div class="plan-price">
+₹3,000
+<small>/year</small>
+</div>
+
+
+<ul>
+
+<li>
+✓ Unlimited idea generation
+</li>
+
+<li>
+✓ Business ideas
+</li>
+
+<li>
+✓ Startup roadmaps
+</li>
+
+<li>
+✓ Revenue strategies
+</li>
+
+<li>
+✓ Marketing suggestions
+</li>
+
+<li>
+✓ Founder network
+</li>
+
+</ul>
+
+
+<button class="dark-btn plan-button"
+onclick="selectPlan('Yearly','₹3,000/year')">
+
+START YEARLY
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- NETWORK -->
+
+<section id="network" class="section">
+
+<div class="container">
+
+<div class="eyebrow">
+CREATE IT NETWORK
+</div>
+
+<h2 class="section-title">
+Don't build<br>
+alone.
+</h2>
+
+<p class="muted"
+style="max-width:650px;line-height:1.8;margin-top:30px">
+
+Create a dedicated space where members can discover
+and contact experienced founders, mentors and
+professionals in their chosen field.
+
+</p>
+
+
+<div class="network-grid">
+
+
+<div class="network-card">
+
+<div class="avatar">
+T
+</div>
+
+<h3>
+Technology
+</h3>
+
+<p>
+Experienced technology founders and product builders.
+</p>
+
+<button class="btn btn-outline"
+onclick="contactFounder('Technology')">
+
+CONNECT
+
+</button>
+
+</div>
+
+
+<div class="network-card">
+
+<div class="avatar">
+B
+</div>
+
+<h3>
+Business
+</h3>
+
+<p>
+Entrepreneurs and business professionals who
+understand growth and operations.
+</p>
+
+<button class="btn btn-outline"
+onclick="contactFounder('Business')">
+
+CONNECT
+
+</button>
+
+</div>
+
+
+<div class="network-card">
+
+<div class="avatar">
+M
+</div>
+
+<h3>
+Marketing
+</h3>
+
+<p>
+Marketing professionals and growth specialists.
+</p>
+
+<button class="btn btn-outline"
+onclick="contactFounder('Marketing')">
+
+CONNECT
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="eyebrow">
+QUESTIONS
+</div>
+
+<h2 class="section-title">
+Frequently<br>
+asked.
+</h2>
+
+
+<div class="faq-list">
+
+
+<div class="faq">
+
+<button class="faq-question"
+onclick="toggleFAQ(this)">
+
+What is CREATE IT?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer hidden">
+
+CREATE IT is a startup-discovery platform designed
+to help people find business opportunities based on
+their interests, skills, resources and goals.
+
+</div>
+
+</div>
+
+
+<div class="faq">
+
+<button class="faq-question"
+onclick="toggleFAQ(this)">
+
+Can I generate unlimited ideas?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer hidden">
+
+The product is designed around unlimited idea
+exploration for subscribed members.
+
+Actual AI usage needs to be managed by the platform backend.
+
+</div>
+
+</div>
+
+
+<div class="faq">
+
+<button class="faq-question"
+onclick="toggleFAQ(this)">
+
+Does CREATE IT guarantee profit?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer hidden">
+
+No.
+
+Business success depends on customers, execution,
+competition, pricing, timing and many other factors.
+
+CREATE IT provides ideas and strategies,
+not guaranteed income.
+
+</div>
+
+</div>
+
+
+<div class="faq">
+
+<button class="faq-question"
+onclick="toggleFAQ(this)">
+
+Can I contact experienced founders?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer hidden">
+
+The planned CREATE IT network allows members to
+discover relevant professionals and communicate with them.
+
+</div>
+
+</div>
+
+
+<div class="faq">
+
+<button class="faq-question"
+onclick="toggleFAQ(this)">
+
+How do I contact customer service?
+
+<span>+</span>
+
+</button>
+
+<div class="faq-answer hidden">
+
+Send your question through the customer-service form below.
+
+Customer-service email:
+
+sp.srk0203@gmail.com
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section contact-section">
+
+<div class="container">
+
+<div class="contact-grid">
+
+
+<div class="contact-copy">
+
+<div class="eyebrow">
+CUSTOMER SERVICE
+</div>
+
+<h2 class="section-title">
+Have a<br>
+question?
+</h2>
+
+<p>
+
+Need help with an idea, your membership or CREATE IT?
+
+Send us your question.
+
+</p>
+
+<a class="contact-email"
+href="mailto:sp.srk0203@gmail.com">
+
+sp.srk0203@gmail.com
+
+</a>
+
+</div>
+
+
+<form class="contact-form"
+onsubmit="sendCustomerQuestion(event)">
+
+<input
+id="customerName"
+type="text"
+placeholder="Your name"
+required
+>
+
+<input
+id="customerEmail"
+type="email"
+placeholder="Your email"
+required
+>
+
+<textarea
+id="customerQuestion"
+placeholder="Write your question..."
+required
+></textarea>
+
+<button
+type="submit"
+class="dark-btn">
+
+SEND QUESTION →
+
+</button>
+
+<div id="contactMessage"
+class="form-message hidden">
+
+Your email application has been prepared.
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-brand">
+CREATE IT
+</div>
+
+<div>
+Founded by SivaRamKrishna &amp; Naga Varshan
+</div>
+
+<div>
+© 2026 CREATE IT
+</div>
+
+</footer>
+
+
+<!-- LOGIN -->
+
+<div id="loginModal" class="modal">
+
+<div class="modal-box">
+
+<button class="modal-close"
+onclick="closeLogin()">
+
+×
+
+</button>
+
+<div class="eyebrow">
+YOUR ACCOUNT
+</div>
+
+<h2 class="modal-title">
+Welcome.
+</h2>
+
+<input
+id="loginEmail"
+class="modal-input"
+type="email"
+placeholder="Email"
+>
+
+<input
+id="loginPassword"
+class="modal-input"
+type="password"
+placeholder="Password"
+>
+
+<button
+class="modal-submit"
+onclick="loginUser()">
+
+LOGIN / SIGN UP
+
+</button>
+
+<p style="color:#777;font-size:11px;line-height:1.6;margin-top:18px">
+
+Demo account interface.
+
+Real authentication should be connected
+to a secure authentication service before launch.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- TOAST -->
+
+<div id="toast" class="toast"></div>
+
+
+<script>
+
+/* QUESTIONNAIRE */
+
+const questions=[
+
+{
+title:"What are you passionate about?",
+options:[
+"Technology & AI",
+"Education",
+"Fashion & Lifestyle",
+"Food & Hospitality",
+"Finance",
+"Gaming",
+"Health & Wellness",
+"I am open to anything"
+]
+},
+
+{
+title:"What is your starting budget?",
+options:[
+"Under ₹10,000",
+"₹10,000 – ₹1,00,000",
+"₹1,00,000 – ₹5,00,000",
+"₹5,00,000+"
+]
+},
+
+{
+title:"How do you want to operate?",
+options:[
+"Fully online",
+"Physical business",
+"Hybrid",
+"I don't mind"
+]
+},
+
+{
+title:"What is your biggest goal?",
+options:[
+"Make additional income",
+"Build a startup",
+"Build a large company",
+"Turn my passion into a business"
+]
+},
+
+{
+title:"How much time can you commit?",
+options:[
+"A few hours per week",
+"Part-time",
+"Full-time",
+"I have a team"
+]
+},
+
+{
+title:"Who would you prefer to sell to?",
+options:[
+"Students",
+"Consumers",
+"Businesses",
+"Anyone with the problem"
+]
+},
+
+{
+title:"What matters most to you?",
+options:[
+"Fast validation",
+"Low startup cost",
+"High growth potential",
+"Long-term stability"
+]
+}
+
+];
+
+
+let currentQuestion=0;
+let answers=[];
+let ideas=[];
+
+
+function renderQuestion(){
+
+const q=questions[currentQuestion];
+
+document.getElementById("questionCount").textContent=
+`QUESTION ${currentQuestion+1} / ${questions.length}`;
+
+document.getElementById("questionTitle").textContent=
+q.title;
+
+
+const options=document.getElementById("questionOptions");
+
+options.innerHTML="";
+
+
+q.options.forEach(option=>{
+
+const button=document.createElement("button");
+
+button.className="option";
+
+button.textContent=option;
+
+
+if(answers[currentQuestion]===option){
+
+button.classList.add("selected");
+
+}
+
+
+button.onclick=function(){
+
+answers[currentQuestion]=option;
+
+document
+.querySelectorAll(".option")
+.forEach(item=>item.classList.remove("selected"));
+
+button.classList.add("selected");
+
+};
+
+
+options.appendChild(button);
+
+});
+
+
+document.getElementById("progressBar").style.width=
+(((currentQuestion+1)/questions.length)*100)+"%";
+
+
+document.getElementById("backButton").style.opacity=
+currentQuestion===0?".4":"1";
+
+
+document.getElementById("nextButton").textContent=
+currentQuestion===questions.length-1
+?"GENERATE IDEAS"
+:"NEXT →";
+
+}
+
+
+function nextQuestion(){
+
+if(!answers[currentQuestion]){
+
+showToast("Please choose an answer first.");
+
+return;
+
+}
+
+
+if(currentQuestion<questions.length-1){
+
+currentQuestion++;
+
+renderQuestion();
+
+return;
+
+}
+
+generateIdeas();
+
+}
+
+
+function previousQuestion(){
+
+if(currentQuestion===0)return;
+
+currentQuestion--;
+
+renderQuestion();
+
+}
+
+
+/* GENERATE IDEAS */
+
+function generateIdeas(){
+
+const results=document.getElementById("results");
+
+const loading=document.getElementById("loading");
+
+results.classList.remove("hidden");
+
+loading.classList.remove("hidden");
+
+document.getElementById("ideaGrid").innerHTML="";
+
+
+setTimeout(()=>{
+
+createIdeas();
+
+loading.classList.add("hidden");
+
+renderIdeas();
+
+results.scrollIntoView({
+behavior:"smooth"
+});
+
+},1500);
+
+}
+
+
+function createIdeas(){
+
+const passion=answers[0]||"Technology";
+
+const budget=answers[1]||"Low budget";
+
+const operation=answers[2]||"Online";
+
+const goal=answers[3]||"Build a startup";
+
+const customer=answers[5]||"Consumers";
+
+
+ideas=[
+
+{
+
+title:`${passion} AI Studio`,
+
+description:
+`A focused AI-powered service that helps ${customer.toLowerCase()} solve a specific problem in ${passion.toLowerCase()}.`,
+
+problem:
+`Many ${customer.toLowerCase()} struggle with repetitive tasks, lack of specialized support and expensive traditional solutions.`,
+
+solution:
+`Create a simple AI-assisted service focused on one narrow, valuable problem.`,
+
+market:customer,
+
+cost:budget,
+
+model:
+"Setup fee + recurring monthly subscription",
+
+firstCustomers:
+"Contact 50 potential customers, offer a small pilot and aim to convert the first 5 into paying customers.",
+
+execution:[
+"Choose one specific customer group.",
+"Interview potential customers.",
+"Identify one expensive or frustrating problem.",
+"Create a minimum viable service.",
+"Get the first 5 paying customers.",
+"Improve based on feedback.",
+"Create a repeatable sales process."
+],
+
+marketing:
+"Direct outreach, social media demonstrations, partnerships, referrals and educational content.",
+
+revenue:
+"Charge a setup fee and recurring monthly subscription. Add premium services later.",
+
+risk:
+"Competition and weak customer demand. Validate the problem before investing heavily."
+
+},
+
+
+{
+
+title:`${passion} Marketplace`,
+
+description:
+`A specialized marketplace connecting ${customer.toLowerCase()} with trusted providers in the ${passion.toLowerCase()} category.`,
+
+problem:
+"Customers often struggle to find trustworthy providers while providers struggle to acquire customers.",
+
+solution:
+"Create a focused platform that makes discovery, trust and transactions easier.",
+
+market:customer,
+
+cost:budget,
+
+model:
+"Transaction commission + premium listings",
+
+firstCustomers:
+"Recruit 20 service providers first, then manually find customers for them.",
+
+execution:[
+"Pick one narrow market.",
+"Interview providers.",
+"Recruit initial providers.",
+"Create simple provider profiles.",
+"Acquire customers manually.",
+"Process the first transactions.",
+"Automate only after demand is proven."
+],
+
+marketing:
+"Local partnerships, referral programs, social media and direct outreach.",
+
+revenue:
+"Take a percentage from each successful transaction and sell premium listings.",
+
+risk:
+"Marketplace businesses can be difficult at the beginning because both customers and providers need to be acquired."
+
+},
+
+
+{
+
+title:`${passion} Student Startup`,
+
+description:
+`A low-cost business designed to let students enter the ${passion.toLowerCase()} market without requiring a large investment.`,
+
+problem:
+"Students want income and entrepreneurial experience but often lack capital, experience and a clear starting point.",
+
+solution:
+"Start with a service instead of a complicated product and turn it into a scalable system.",
+
+market:
+"Students and young professionals",
+
+cost:
+"Low",
+
+model:
+"Service fee + subscription",
+
+firstCustomers:
+"Start with classmates, local businesses and communities where you already have access.",
+
+execution:[
+"Choose a specific problem.",
+"Find 20 people who have it.",
+"Offer to solve it manually.",
+"Charge the first customer.",
+"Document the process.",
+"Turn the process into a product.",
+"Scale through referrals."
+],
+
+marketing:
+"Campus communities, Instagram, WhatsApp groups, short videos and referrals.",
+
+revenue:
+"Start with direct service revenue and transition toward recurring revenue.",
+
+risk:
+"The business may remain a service rather than becoming scalable. Productize the most repeatable parts."
+
+},
+
+
+{
+
+title:`${passion} Local Business OS`,
+
+description:
+`A digital platform helping small local businesses manage customers, marketing and daily operations.`,
+
+problem:
+"Many small businesses still manage customer relationships and marketing manually.",
+
+solution:
+"Create one simple dashboard focused on one type of local business.",
+
+market:
+"Local businesses",
+
+cost:
+budget,
+
+model:
+"Monthly SaaS subscription",
+
+firstCustomers:
+"Approach local businesses personally and demonstrate one useful feature.",
+
+execution:[
+"Choose one business category.",
+"Interview 20 owners.",
+"Identify one common operational problem.",
+"Build a small MVP.",
+"Offer a free trial.",
+"Measure results.",
+"Convert successful trials to paid plans."
+],
+
+marketing:
+"Local sales, Google visibility, partnerships and customer referrals.",
+
+revenue:
+"Recurring monthly software subscriptions.",
+
+risk:
+"Building too many features before proving demand."
+
+}
+
+];
+
+}
+
+
+/* DISPLAY IDEAS */
+
+function renderIdeas(){
+
+const grid=document.getElementById("ideaGrid");
+
+grid.innerHTML="";
+
+
+ideas.forEach((idea,index)=>{
+
+const card=document.createElement("article");
+
+card.className="idea-card";
+
+
+card.innerHTML=`
+
+<span class="ai-tag">
+CREATE AI MATCH
+</span>
+
+<h3>
+${idea.title}
+</h3>
+
+<p>
+${idea.description}
+</p>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+THE PROBLEM
+</div>
+
+<p>
+${idea.problem}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+THE SOLUTION
+</div>
+
+<p>
+${idea.solution}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+TARGET MARKET
+</div>
+
+<p>
+${idea.market}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+STARTING COST
+</div>
+
+<p>
+${idea.cost}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+BUSINESS MODEL
+</div>
+
+<p>
+${idea.model}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+FIRST CUSTOMERS
+</div>
+
+<p>
+${idea.firstCustomers}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+EXECUTION PLAN
+</div>
+
+<ul>
+
+${idea.execution
+.map(step=>`<li>${step}</li>`)
+.join("")}
+
+</ul>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+MARKETING
+</div>
+
+<p>
+${idea.marketing}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+REVENUE
+</div>
+
+<p>
+${idea.revenue}
+</p>
+
+</div>
+
+
+<div class="idea-detail">
+
+<div class="idea-detail-title">
+RISK
+</div>
+
+<p>
+${idea.risk}
+</p>
+
+</div>
+
+
+<div class="idea-actions">
+
+<button
+class="btn btn-white"
+onclick="showPlan(${index})">
+
+BUILD THIS IDEA
+
+</button>
+
+
+<button
+class="btn btn-outline"
+onclick="saveIdea(${index})">
+
+SAVE IDEA
+
+</button>
+
+</div>
+
+`;
+
+
+grid.appendChild(card);
+
+});
+
+}
+
+
+/* MORE IDEAS */
+
+function generateMoreIdeas(){
+
+if(ideas.length===0){
+
+goToDiscover();
+
+return;
+
+}
+
+
+document.getElementById("loading")
+.classList.remove("hidden");
+
+
+setTimeout(()=>{
+
+const base=ideas.slice(0,4);
+
+
+const more=base.map(
+(idea,index)=>({
+
+...idea,
+
+title:
+idea.title+" "+(ideas.length+index+1)
+
+})
+);
+
+
+ideas.push(...more);
+
+
+document.getElementById("loading")
+.classList.add("hidden");
+
+
+renderIdeas();
+
+
+showToast(
+"More business opportunities created."
+);
+
+},1000);
+
+}
+
+
+/* SAVE IDEA */
+
+function saveIdea(index){
+
+const saved=
+JSON.parse(
+localStorage.getItem("createItSavedIdeas")||"[]"
+);
+
+
+saved.push(ideas[index]);
+
+
+localStorage.setItem(
+"createItSavedIdeas",
+JSON.stringify(saved)
+);
+
+
+showToast(
+"Idea saved to your dashboard."
+);
+
+}
+
+
+/* EXECUTION PLAN */
+
+function showPlan(index){
+
+const idea=ideas[index];
+
+
+alert(
+
+"CREATE IT EXECUTION PLAN\n\n"+
+
+idea.title+
+
+"\n\nDAY 1–7\n"+
+"Validate the problem and speak with potential customers."+
+
+"\n\nDAY 8–30\n"+
+"Build and test the smallest useful version."+
+
+"\n\nDAY 31–60\n"+
+"Acquire paying customers and improve the offer."+
+
+"\n\nDAY 61–90\n"+
+"Create repeatable sales and marketing systems."+
+
+"\n\nImportant: validate demand before making large investments."
+
+);
+
+}
+
+
+/* NAVIGATION */
+
+function goToDiscover(){
+
+document
+.getElementById("discover")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+function scrollToSection(section){
+
+document
+.getElementById(section)
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+/* LOGIN */
+
+function openLogin(){
+
+document
+.getElementById("loginModal")
+.classList.add("active");
+
+}
+
+
+function closeLogin(){
+
+document
+.getElementById("loginModal")
+.classList.remove("active");
+
+}
+
+
+function loginUser(){
+
+const email=
+document.getElementById("loginEmail")
+.value.trim();
+
+const password=
+document.getElementById("loginPassword")
+.value.trim();
+
+
+if(!email||!password){
+
+showToast(
+"Enter your email and password."
+);
+
+return;
+
+}
+
+
+localStorage.setItem(
+"createItUser",
+email
+);
+
+
+closeLogin();
+
+
+showToast(
+"Welcome to CREATE IT."
+);
+
+}
+
+
+/* SUBSCRIPTION */
+
+function selectPlan(plan,price){
+
+showToast(
+`${plan} selected — ${price}`
+);
+
+}
+
+
+/* FOUNDER NETWORK */
+
+function contactFounder(category){
+
+const subject=
+encodeURIComponent(
+`CREATE IT Founder Network — ${category}`
+);
+
+
+const body=
+encodeURIComponent(
+
+`Hello CREATE IT,
+
+I would like to connect with an experienced person in:
+
+${category}
+
+My name:
+
+My startup idea:
+
+What I would like help with:
+
+Thank you.`
+
+);
+
+
+window.location.href=
+`mailto:sp.srk0203@gmail.com?subject=${subject}&body=${body}`;
+
+}
+
+
+/* CUSTOMER SERVICE EMAIL */
+
+function sendCustomerQuestion(event){
+
+event.preventDefault();
+
+
+const name=
+document.getElementById("customerName")
+.value.trim();
+
+
+const email=
+document.getElementById("customerEmail")
+.value.trim();
+
+
+const question=
+document.getElementById("customerQuestion")
+.value.trim();
+
+
+if(!name||!email||!question){
+
+showToast(
+"Please complete all fields."
+);
+
+return;
+
+}
+
+
+const subject=
+encodeURIComponent(
+`CREATE IT Customer Question — ${name}`
+);
+
+
+const body=
+encodeURIComponent(
+
+`CREATE IT CUSTOMER QUESTION
+
+Name: ${name}
+
+Email: ${email}
+
+Question:
+
+${question}
+
+© 2026 CREATE IT`
+
+);
+
+
+window.location.href=
+`mailto:sp.srk0203@gmail.com?subject=${subject}&body=${body}`;
+
+
+document
+.getElementById("contactMessage")
+.classList.remove("hidden");
+
+}
+
+
+/* FAQ */
+
+function toggleFAQ(button){
+
+const answer=
+button.nextElementSibling;
+
+
+answer.classList.toggle("hidden");
+
+
+button.querySelector("span").textContent=
+answer.classList.contains("hidden")
+?"+"
+:"−";
+
+}
+
+
+/* TOAST */
+
+function showToast(message){
+
+const toast=
+document.getElementById("toast");
+
+
+toast.textContent=message;
+
+
+toast.classList.add("show");
+
+
+setTimeout(
+()=>toast.classList.remove("show"),
+3000
+);
+
+}
+
+
+/* CLOSE MODAL */
+
+document
+.getElementById("loginModal")
+.addEventListener(
+"click",
+function(event){
+
+if(event.target===this){
+
+closeLogin();
+
+}
+
+}
+);
+
+
+/* START */
+
+renderQuestion();
+
+</script>
+
+</body>
+</html>
